@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; }
+body { @apply text-slate-800; }
+
+
+/* Light/Dark base */
+:root {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #0f172a;
+}
+.dark:root {
+  --bg: #0b1020;
+  --card: #111827;
+  --text: #e5e7eb;
+}
+html, body { background: var(--bg); color: var(--text); }
+
+/* Card helper */
+.card {
+  background: var(--card);
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgb(2 6 23 / 0.08);
+}

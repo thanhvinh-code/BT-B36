@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "Bom tấn mùa hè phá kỷ lục phòng vé",
+    "thumbnail": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop",
+    "excerpt": "Doanh thu mở màn vượt mốc 200 tỷ...",
+    "content": "Nội dung bài viết demo...",
+    "createdAt": "2025-08-01"
+  },
+  {
+    "id": "2",
+    "title": "Trailer mới của siêu phẩm sci-fi",
+    "thumbnail": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=1200&auto=format&fit=crop",
+    "excerpt": "Kỹ xảo mãn nhãn, kịch bản cuốn hút...",
+    "content": "Nội dung bài viết demo...",
+    "createdAt": "2025-08-10"
+  },
+  {
+    "id": "3",
+    "title": "Top 10 phim đáng xem tháng này",
+    "thumbnail": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963f?q=80&w=1200&auto=format&fit=crop",
+    "excerpt": "Danh sách tổng hợp bởi MovieBC...",
+    "content": "Nội dung bài viết demo...",
+    "createdAt": "2025-08-15"
+  }
+]
